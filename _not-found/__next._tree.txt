@@ -1,6 +1,6 @@
 :HL["/kintz-editorial-demo/_next/static/chunks/31eub9axk0rqv.css","style"]
 :HL["/kintz-editorial-demo/_next/static/chunks/343-_p8mssoa_.css","style"]
-:HL["/kintz-editorial-demo/_next/static/chunks/3qru124a-p059.css","style"]
+:HL["/kintz-editorial-demo/_next/static/chunks/3qatjqdhc96h2.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"s-Fxq0Q2QD7Nbwwv2wEu3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xhnYJpFNm2vW8ANyDn0XS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
