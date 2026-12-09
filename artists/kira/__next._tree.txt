@@ -1,0 +1,9 @@
+:HL["/kintz-editorial-demo/_next/static/chunks/305v9vltfh6dl.css","style"]
+:HL["/kintz-editorial-demo/_next/static/chunks/343-_p8mssoa_.css","style"]
+:HL["/kintz-editorial-demo/_next/static/chunks/20l3uejlllag0.css","style"]
+:HL["/kintz-editorial-demo/_next/static/media/a2f911bb771cfcfd-s.p.0wfs66p3l27ni.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kintz-editorial-demo/_next/static/media/b7c17852bbb52245-s.p.1hjf3jqny6u66.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"kira","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"artists","h":96,"c":"$Q2"}]]
+0:{"b":"VRtpq-Kxg-Rxz_JcbI7LX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
