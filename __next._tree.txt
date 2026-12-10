@@ -3,4 +3,4 @@
 :HL["/kintz-editorial-demo/_next/static/chunks/3qatjqdhc96h2.css","style"]
 :HL["/kintz-editorial-demo/_next/static/media/a2f911bb771cfcfd-s.p.0wfs66p3l27ni.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"xhnYJpFNm2vW8ANyDn0XS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fqsbFNAnBe6zOdDD-3K6e","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
